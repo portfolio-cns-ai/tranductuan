@@ -21,4 +21,4 @@ Theme đang dùng là `tech-dark`, định hướng Công nghệ thông tin:
 - Card: trắng/xám sáng
 - Layout: hero 2 cột, terminal/code card, project cards và summary grid
 
-Để đổi theme cho sinh viên khác, sửa `data-theme` trên thẻ `body`, thêm object mới trong `themeConfig` của `js/script.js`, sau đó cập nhật các CSS variables tương ứng trong `css/style.css`.
+Để đổi theme cho người học khác, sửa `data-theme` trên thẻ `body`, thêm object mới trong `themeConfig` của `js/script.js`, sau đó cập nhật các CSS variables tương ứng trong `css/style.css`.
