@@ -328,6 +328,42 @@ p {
   content: none;
 }
 
+.hero-avatar-card {
+  display: grid;
+  grid-template-columns: 92px 1fr;
+  gap: 14px;
+  align-items: center;
+  padding: 12px;
+  border: 1px solid rgba(96, 165, 250, 0.26);
+  border-radius: 20px;
+  background: rgba(248, 250, 252, 0.96);
+}
+
+.hero-avatar-card img {
+  width: 92px;
+  height: 112px;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 16px;
+  border: 1px solid rgba(37, 99, 235, 0.18);
+}
+
+.hero-avatar-card span,
+.hero-avatar-card strong {
+  display: block;
+}
+
+.hero-avatar-card span {
+  color: var(--theme-primary-dark);
+  font-weight: 800;
+  font-size: 1.04rem;
+}
+
+.hero-avatar-card strong {
+  margin-top: 4px;
+  color: var(--theme-ink);
+}
+
 .code-window {
   overflow: hidden;
   border: 1px solid rgba(96, 165, 250, 0.24);
@@ -470,19 +506,13 @@ p {
 
 .profile-avatar {
   width: 100%;
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 4 / 5;
   object-fit: cover;
-  object-position: center 28%;
+  object-position: center top;
   margin-bottom: 20px;
   border-radius: 18px;
   border: 1px solid var(--theme-border-soft);
   box-shadow: var(--theme-shadow-soft);
-}
-
-.placeholder-avatar {
-  object-fit: contain;
-  padding: 18px;
-  background: #e0f2fe;
 }
 
 .profile-label {

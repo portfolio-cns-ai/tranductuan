@@ -7,7 +7,7 @@ Website portfolio học phần của Trần Đức Tuấn, MSSV 25021998, lớp 
 - `index.html`: trang chủ, giới thiệu cá nhân, danh sách 6 bài tập và tiến trình học tập.
 - `pages/`: trang chi tiết từng bài và trang tổng kết.
 - `files/`: PDF minh chứng từ `bai1.pdf` đến `bai6.pdf`.
-- `images/`: favicon, avatar SVG và hình minh họa bài tập.
+- `images/`: favicon, avatar và hình minh họa bài tập.
 - `css/style.css`: layout responsive và design tokens.
 - `js/script.js`: cấu hình theme, menu mobile, active nav và hiệu ứng hiển thị.
 
